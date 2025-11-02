@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">⚡ LearnForge</div>
+    <nav>
+      <a href="#" class="nav-link active">Home</a>
+      <a href="#" class="nav-link">Profile</a>
+      <a href="#" id="loginBtn" class="nav-link">Login</a>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main class="container">
+    <h1 class="title">Available Courses</h1>
+    <section id="courseList" class="course-list">
+      <!-- Courses will be loaded dynamically -->
+    </section>
+  </main>
+
+  <!-- Course Detail Modal -->
+  <div id="courseModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2 id="courseTitle"></h2>
+      <p id="courseDescription"></p>
+      <ul id="lessonList"></ul>
+      <button id="completeCourseBtn" class="btn">Mark as Completed</button>
+    </div>
+  </div>
+
+  <!-- Login/Signup Modal -->
+  <div id="authModal" class="modal">
+    <div class="modal-content auth">
+      <span id="closeAuth" class="close">&times;</span>
+      <h2>Login / Sign Up</h2>
+      <input type="text" placeholder="Username">
+      <input type="password" placeholder="Password">
+      <button class="btn">Login</button>
+      <p class="note">UI only — no backend required</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
